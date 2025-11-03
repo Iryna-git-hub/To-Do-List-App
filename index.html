@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>To‑Do List</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <h1 class="title">To‑Do List</h1>
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Toggle theme"
+        >
+          🌙
+        </button>
+      </header>
+
+      <section class="todo-panel">
+        <form id="todo-form" class="todo-form" aria-label="Add todo">
+          <input
+            id="todo-input"
+            class="todo-input"
+            type="text"
+            placeholder="Add a task..."
+            autocomplete="off"
+          />
+          <button type="submit" class="add-btn">Add</button>
+        </form>
+
+        <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+        <footer class="todo-footer">
+          <div class="filters" role="tablist" aria-label="Filters">
+            <button class="filter-btn active" data-filter="all" type="button">
+              All
+            </button>
+            <button class="filter-btn" data-filter="active" type="button">
+              Active
+            </button>
+            <button class="filter-btn" data-filter="completed" type="button">
+              Completed
+            </button>
+          </div>
+          <div class="hint">Double-click a task to edit</div>
+        </footer>
+      </section>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
