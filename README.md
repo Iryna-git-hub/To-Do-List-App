@@ -2,6 +2,8 @@
 
 A lightweight, client-side to-do list built with vanilla HTML, CSS, and JavaScript — no frameworks, no dependencies.
 
+<img src="./screenshot.png" alt="project screenshot">
+
 ## Features
 
 - **Add tasks** — type a task and press **Add** or hit Enter
