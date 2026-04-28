@@ -35,7 +35,6 @@ body {
   padding: 24px;
 }
 
-/* Dark theme */
 body.dark {
   --bg: #0b1221;
   --panel: #0f1724;
@@ -114,7 +113,6 @@ body.dark .todo-input {
   cursor: pointer;
 }
 
-/* List */
 .todo-list {
   list-style: none;
   margin: 0;
@@ -148,7 +146,6 @@ body.dark .todo-list li {
   opacity: 0.6;
 }
 
-/* Completed tasks: force SVG stroke + opacity */
 .todo-list li.completed svg {
   stroke: var(--muted) !important;
   opacity: 0.6 !important;
@@ -172,6 +169,42 @@ body.dark .todo-list li {
 }
 body.dark .actions button:hover {
   background: rgba(255, 255, 255, 0.02);
+}
+
+.todo-marker {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin-right: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    transform 0.12s ease,
+    opacity 0.12s ease;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+.todo-marker[aria-pressed="true"] {
+  color: var(--muted);
+}
+.todo-marker.pressing {
+  transform: scale(0.88);
+  opacity: 0.9;
+}
+
+.edit-input {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid transparent;
+  outline: none;
+  box-sizing: border-box;
+  display: inline-block;
+  min-width: 80px;
+  padding: 0;
+  margin: 0;
 }
 
 .todo-footer {
@@ -213,7 +246,6 @@ body.dark .actions button:hover {
   border-radius: 8px;
 }
 
-/* Small screens */
 @media (max-width: 480px) {
   .title {
     font-size: 1rem;
